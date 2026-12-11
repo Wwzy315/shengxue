@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf9f4">
+<title>升学中心 AI · 探月学校</title>
+<meta name="description" content="探月学校升学中心：选课、标化、活动、文书与选校资料库，以及可追溯来源的升学助手。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot"></span>探月学校 · 升学中心</span>
+      <h1 class="hero-title">把升学这件事，<br>讲<em>清楚</em>。</h1>
+      <p class="hero-sub">选课、标化、活动、文书、选校——资料库里都有；找不到的，直接问升学助手，回答会告诉你出处。</p>
+
+      <form class="ask-box" id="heroAsk">
+        <input id="heroInput" type="text" autocomplete="off" placeholder="问问助手，比如：11 年级暑假该怎么安排？" aria-label="向升学助手提问">
+        <button class="btn btn-red" type="submit">问一问 <span class="arw">→</span></button>
+      </form>
+      <p class="hero-hint">回答只来自升学中心资料库，并附来源链接；资料库里没有的，会直接说没有。</p>
+
+      <div class="chips" id="heroChips"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Now</p>
+          <h2>现在该做什么</h2>
+        </div>
+        <div class="right"><span style="font-size:12.5px;color:#7c7568">内容随上方学段切换</span></div>
+      </div>
+      <div id="stageArea"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px">
+    <div class="wrap">
+      <div class="library-cta">
+        <div>
+          <p class="kicker">Library</p>
+          <h2>按主题，找你要的那一篇</h2>
+          <p>升学全景、各国升学体系、标化与选课、专业探索、活动与夏校、家长篇…… 也可以直接搜索关键词。</p>
+          <a class="btn btn-primary" href="library.html">进入资料库 <span class="arw">→</span></a>
+        </div>
+        <div class="cat-cloud" id="catCloud"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Picks</p>
+          <h2>推荐给你</h2>
+        </div>
+        <div class="right">
+          <button class="btn btn-ghost btn-sm" id="refreshRecs" type="button">换一批 ↻</button>
+        </div>
+      </div>
+      <div class="rec-grid" id="recGrid"></div>
+    </div>
+  </section>
+
+</main>
+<noscript>
+  <div class="wrap" style="padding:40px 24px">
+    <div class="empty"><b>需要开启 JavaScript</b>本站为静态原型，页面内容由脚本渲染，请在浏览器设置中允许 JavaScript 后刷新。</div>
+  </div>
+</noscript>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

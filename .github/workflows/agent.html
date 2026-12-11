@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf9f4">
+<title>升学助手 · 升学中心 AI</title>
+<meta name="description" content="基于升学中心资料库的自然语言问答，回答附来源链接；资料库没有的信息会直接说明并给出联系人。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="agent">
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>升学助手</h1>
+      <p>基于资料库回答问题，每条回答附来源链接；资料库里没有的内容会直接说明，并给出对应年级的升学联系人。</p>
+    </div>
+
+    <div class="agent-layout" style="margin-top:24px">
+      <aside class="agent-aside">
+        <div class="aside-card">
+          <h4>可选设置</h4>
+          <div class="field">
+            <label for="gradeSel">你的年级</label>
+            <select id="gradeSel">
+              <option value="">不选 / 跳过</option>
+              <option value="G9">G9</option>
+              <option value="G10">G10</option>
+              <option value="G11">G11</option>
+              <option value="G12">G12</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="countrySel">目标国家 / 地区</label>
+            <select id="countrySel">
+              <option value="">不选 / 跳过</option>
+              <option>美国</option>
+              <option>英国</option>
+              <option>加拿大</option>
+              <option>澳大利亚</option>
+              <option>新西兰</option>
+              <option>香港</option>
+              <option>日本</option>
+              <option>韩国</option>
+              <option>新加坡</option>
+              <option>荷兰</option>
+              <option>德国</option>
+              <option>欧洲其他国家</option>
+              <option>还没有确定</option>
+            </select>
+          </div>
+          <p class="hint">两项都可以跳过。填写后，回答会优先匹配该年级 / 该国家的资料。</p>
+        </div>
+
+        <div class="aside-card">
+          <h4>边界说明</h4>
+          <p class="hint" style="margin-top:0">
+            助手只回答资料库内的通用信息：不做录取预测、不评价具体学生、不代替升学老师的个案判断。<br><br>
+            遇到资料库没有的问题，它会明确说「没有」，并把问题记录下来供老师补充。
+          </p>
+        </div>
+
+        <div class="aside-card">
+          <h4>升学联系人</h4>
+          <p class="hint" style="margin-top:0">
+            G9 · Elena 刘妮讴<br>
+            G10 · Suzie 曾秋宜<br>
+            G11 · Vivi 王玮玮<br>
+            G12 · 直接联系你的升学老师
+          </p>
+        </div>
+      </aside>
+
+      <div class="chat-card">
+        <div class="chat-top">
+          <div class="agent-avatar" aria-hidden="true">问</div>
+          <div>
+            <b>升学助手</b>
+            <span>资料库检索 · 回答附来源 · 当前学段 <em id="bandNow" style="font-style:normal">G9–G10</em></span>
+          </div>
+        </div>
+
+        <div class="chat-scroll" id="chatScroll" aria-live="polite"></div>
+        <div class="suggest-wrap" id="suggestWrap"></div>
+
+        <div class="composer">
+          <form id="composer">
+            <textarea id="composerInput" rows="1" placeholder="输入你的问题，例如：美国本科申请需要哪些材料？" aria-label="输入问题"></textarea>
+            <button class="btn btn-red" type="submit">发送</button>
+          </form>
+          <div class="composer-note">
+            <span>· 不要求登录，不收集学生个人信息</span>
+            <span>· 回答仅代表资料库内容</span>
+            <span>· 以官网为准</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<noscript>
+  <div class="wrap" style="padding:40px 24px">
+    <div class="empty"><b>需要开启 JavaScript</b>请在浏览器设置中允许 JavaScript 后刷新。</div>
+  </div>
+</noscript>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

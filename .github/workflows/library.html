@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf9f4">
+<title>资料库 · 升学中心 AI</title>
+<meta name="description" content="按分类浏览、搜索探月学校升学中心资料库，查看条目详情。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="library">
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>资料库</h1>
+      <p>按分类浏览或直接搜索。内容主体来自升学知识库，由升学中心老师定期维护；点开任一条目可查看完整内容。</p>
+    </div>
+
+    <div class="lib-layout" style="margin-top:26px">
+      <aside class="lib-side">
+        <div class="side-card">
+          <p class="kicker" style="margin-bottom:8px">分类</p>
+          <div id="tree"></div>
+        </div>
+        <div class="side-card" style="margin-top:12px">
+          <p class="kicker" style="margin-bottom:8px">说明</p>
+          <p style="font-size:12.5px;color:#7c7568;margin:0;line-height:1.75">
+            内容编辑权限仅限升学中心指定人员。<br>
+            发现信息过期或缺失，请联系你的升学老师，或在升学助手里提出来。
+          </p>
+        </div>
+      </aside>
+
+      <div>
+        <div class="lib-toolbar">
+          <label class="search-field">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path>
+            </svg>
+            <input id="libSearch" type="search" autocomplete="off" placeholder="搜索标题、标签或正文关键词，如「美国」「文书」「夏校」" aria-label="搜索资料库">
+          </label>
+          <div class="seg" id="libBand" role="group" aria-label="按学段筛选">
+            <button type="button" data-band="">全部</button>
+            <button type="button" data-band="G9-G10">G9–G10</button>
+            <button type="button" data-band="G11-G12">G11–G12</button>
+          </div>
+        </div>
+
+        <div class="crumbs" id="crumbs"></div>
+        <p class="lib-count" id="libCount"></p>
+        <div class="art-grid" id="libList"></div>
+        <div class="empty" id="libEmpty" style="display:none">
+          <b>没有找到匹配的内容</b>
+          换个关键词试试，或者直接问升学助手——它会在资料库里帮你找。
+          <p style="margin:16px 0 0"><a class="btn btn-primary btn-sm" href="agent.html">去问升学助手 →</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<noscript>
+  <div class="wrap" style="padding:40px 24px">
+    <div class="empty"><b>需要开启 JavaScript</b>请在浏览器设置中允许 JavaScript 后刷新。</div>
+  </div>
+</noscript>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
